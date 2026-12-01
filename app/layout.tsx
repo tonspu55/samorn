@@ -6,7 +6,7 @@ import { Noto_Sans_Thai } from "next/font/google";
 import { cn } from "@/features/components/libs/utils";
 
 export const metadata: Metadata = {
-  title: "แชมพูปลูกผม SAMORN HAIR TONIC",
+  title: "SAMORN HAIR",
   description: "เริ่มต้นดี เริ่มที่แชมพูดี อ่อนโยน ปลอดภัย ไร้กังวล",
 };
 const FONT = Noto_Sans_Thai({
@@ -26,7 +26,7 @@ export default function RootLayout({
       <body
         className={cn(
           "min-h-screen bg-background  antialiased",
-          FONT.className
+          FONT.className,
         )}
       >
         <Providers>{children}</Providers>

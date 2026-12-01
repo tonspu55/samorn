@@ -9,10 +9,7 @@ const thumbnails = [
     alt: "Samorn hair serum",
     src_laptop: "/assets/images/thumbnails/LINE_ALBUM_2_240725.jpg",
   },
-  {
-    alt: "Samorn hair serum",
-    src_laptop: "/assets/images/thumbnails/LINE_ALBUM_3_240725.jpg",
-  },
+
   {
     alt: "Samorn hair serum",
     src_laptop: "/assets/images/thumbnails/LINE_ALBUM_4_240725.jpg",
