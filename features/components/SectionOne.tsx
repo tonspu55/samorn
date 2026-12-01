@@ -14,10 +14,6 @@ const thumbnails = [
     alt: "Samorn hair serum",
     src_laptop: "/assets/images/thumbnails/LINE_ALBUM_4_240725.jpg",
   },
-  {
-    alt: "Samorn hair serum",
-    src_laptop: "/assets/images/thumbnails/LINE_ALBUM_1_240725.jpg",
-  },
 ];
 
 const SectionOne = () => {
