@@ -37,6 +37,11 @@ const socialItems = [
     href: "https://lin.ee/HRWGJVs",
     src: "/assets/images/line.png",
   },
+  {
+    alt: "whatsapp",
+    href: "https://wa.me/66897892645",
+    src: "/assets/images/whatsapp.png",
+  },
 ];
 
 const Header = (props: NavbarProps) => {
